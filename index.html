@@ -1,116 +1,226 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for All-in-One Flashlight / Đèn Pin Đa Năng.">
-  <title>Privacy Policy — All-in-One Flashlight</title>
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Thomas Naut — thông tin chung và các ứng dụng di động đã phát triển.">
+  <title>Thomas Naut — Ứng dụng di động</title>
   <style>
-    :root { color-scheme: light; --ink: #18212f; --muted: #536174; --accent: #b76d00; --line: #e3e8ef; --paper: #fff; --wash: #f4f6f8; }
+    :root {
+      color-scheme: light;
+      --ink: #172521;
+      --muted: #63716b;
+      --accent: #15745b;
+      --line: #dfe7e1;
+      --paper: #fff;
+      --wash: #f5f7f4;
+      --amber: #b56d16;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { width: min(850px, calc(100% - 32px)); margin: 36px auto; padding: clamp(22px, 5vw, 52px); background: var(--paper); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 12px 36px #18212f0c; }
-    h1, h2 { line-height: 1.25; }
-    h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 42px); letter-spacing: -.03em; }
-    h2 { margin: 30px 0 10px; font-size: 21px; }
-    p, ul { margin: 10px 0; }
-    ul { padding-left: 24px; }
-    a { color: #805000; }
-    .sub { margin: 0; color: var(--muted); }
-    .meta { margin: 24px 0; padding: 16px 18px; background: #fff8e9; border: 1px solid #f2dfb8; border-radius: 12px; }
-    .languages { display: flex; gap: 16px; padding: 14px 0 4px; border-bottom: 1px solid var(--line); }
-    .languages a { font-weight: 650; text-decoration: none; }
-    .draft { color: #7d4d00; font-weight: 650; }
-    footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .shell { width: min(1080px, calc(100% - 36px)); margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 82px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 750; }
+    .monogram {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border-radius: 12px;
+      color: #fff;
+      background: var(--ink);
+      font-size: 13px;
+      letter-spacing: .04em;
+    }
+    .nav { display: flex; gap: 24px; }
+    .nav a { color: var(--muted); font-size: 14px; font-weight: 650; text-decoration: none; }
+    .nav a:hover, .text-link:hover { color: var(--accent); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+      align-items: center;
+      gap: 56px;
+      padding: clamp(64px, 10vw, 112px) 0 88px;
+    }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 { max-width: 680px; margin: 0; font-size: clamp(42px, 7vw, 72px); line-height: 1.04; letter-spacing: -.055em; }
+    .intro { max-width: 620px; margin: 24px 0 0; color: var(--muted); font-size: clamp(17px, 2vw, 20px); }
+    .hero-note {
+      padding: 26px;
+      border: 1px solid #d6e7df;
+      border-radius: 24px;
+      background: linear-gradient(145deg, #e4f2eb, #f8f4e9);
+    }
+    .hero-note .note-label { color: var(--muted); font-size: 13px; font-weight: 700; }
+    .hero-note p { margin: 9px 0 0; font-size: 21px; font-weight: 700; line-height: 1.35; }
+    .hero-note small { display: block; margin-top: 16px; color: var(--muted); }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+    h2 { margin: 0; font-size: clamp(28px, 4vw, 38px); letter-spacing: -.04em; }
+    .section-heading p { max-width: 380px; margin: 0; color: var(--muted); font-size: 14px; }
+    .apps { padding-bottom: 92px; }
+    .app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .app-card {
+      display: flex;
+      min-height: 340px;
+      flex-direction: column;
+      padding: clamp(23px, 4vw, 34px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: 0 12px 34px #15261e08;
+    }
+    .app-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .app-mark {
+      display: grid;
+      width: 54px;
+      height: 54px;
+      place-items: center;
+      border-radius: 17px;
+      color: #70440d;
+      background: #fff1d8;
+      font-size: 15px;
+      font-weight: 850;
+      letter-spacing: -.04em;
+    }
+    .app-mark.cartube { color: #125942; background: #def2e8; }
+    .platform { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .app-card h3 { margin: 24px 0 5px; font-size: 24px; letter-spacing: -.025em; }
+    .app-subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+    .app-description { margin: 16px 0 0; color: #35443d; }
+    .features { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .features span { padding: 5px 10px; border-radius: 999px; color: #405149; background: #f0f4f0; font-size: 12px; font-weight: 650; }
+    .text-link { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding-top: 24px; color: var(--accent); font-size: 14px; font-weight: 750; text-decoration: none; }
+    .contact {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 54px;
+      padding: clamp(24px, 5vw, 40px);
+      border-radius: 24px;
+      color: #f5fbf7;
+      background: #172b24;
+    }
+    .contact h2 { font-size: 30px; }
+    .contact p { margin: 8px 0 0; color: #bfd0c7; }
+    .contact a { flex: none; padding: 12px 17px; border-radius: 999px; color: var(--ink); background: #dff1e6; font-size: 14px; font-weight: 750; text-decoration: none; }
+    footer { padding: 0 0 30px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 30px; padding: 64px 0 68px; }
+      .hero-note { max-width: 500px; }
+      .section-heading { align-items: start; flex-direction: column; }
+      .app-grid { grid-template-columns: 1fr; }
+      .app-card { min-height: 320px; }
+    }
+    @media (max-width: 520px) {
+      .topbar { min-height: 70px; }
+      .nav { gap: 14px; }
+      .nav a { font-size: 13px; }
+      .brand-name { font-size: 14px; }
+      .contact { align-items: start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Privacy Policy</h1>
-    <p class="sub">All-in-One Flashlight / Đèn Pin Đa Năng</p>
-    <p class="sub">Effective date: December 3, 2026</p>
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="Thomas Naut, đầu trang">
+      <span class="monogram" aria-hidden="true">TN</span>
+      <span class="brand-name">Thomas Naut</span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#apps">Ứng dụng</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
   </header>
 
-  <nav class="languages" aria-label="Languages">
-    <a href="#english">English</a>
-    <a href="#vietnamese">Tiếng Việt</a>
-  </nav>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="intro-title">
+      <div>
+        <p class="eyebrow">Nhà phát triển ứng dụng di động</p>
+        <h1 id="intro-title">Xin chào, mình là Thomas Naut.</h1>
+        <p class="intro">Mình xây dựng ứng dụng di động cho những nhu cầu quen thuộc — từ công cụ chiếu sáng hằng ngày đến trải nghiệm nghe và xem trên điện thoại.</p>
+      </div>
+      <aside class="hero-note" aria-label="Giới thiệu">
+        <span class="note-label">Đang phát triển</span>
+        <p>Các ứng dụng Android tập trung vào tính hữu ích và trải nghiệm sử dụng đơn giản.</p>
+        <small>Flutter · Ứng dụng di động</small>
+      </aside>
+    </section>
 
-  <section id="english" lang="en">
-    <h2>English</h2>
-    <p>This policy explains how All-in-One Flashlight (also named Đèn Pin Đa Năng) handles information when you use the app.</p>
+    <section id="apps" class="apps" aria-labelledby="apps-title">
+      <div class="section-heading">
+        <h2 id="apps-title">Ứng dụng</h2>
+        <p>Một vài dự án mình đã tạo và đang phát triển.</p>
+      </div>
 
-    <h2>Information the app uses</h2>
-    <ul>
-      <li><strong>Microphone for Music Sync:</strong> If you start Music Sync and grant microphone access, the app reads a live audio stream to calculate sound levels and control the flashlight. Audio is processed on your device; the app does not save or send the audio stream to the developer.</li>
-      <li><strong>Motion sensors:</strong> If you enable shake-to-toggle, motion readings are used while the LED screen is active to detect a shake. Compass readings are used on the compass screen to calculate direction. These readings are processed on your device and are not sent to the developer.</li>
-      <li><strong>Local preferences:</strong> The app stores settings such as the shake-to-toggle option and language preference in the app's local storage. These settings are not sent to the developer.</li>
-      <li><strong>Flashlight:</strong> The app controls the device's rear LED flash. It does not use this feature to take or store photos or videos.</li>
-    </ul>
+      <div class="app-grid">
+        <article class="app-card">
+          <div class="app-top">
+            <span class="app-mark" aria-hidden="true">FL</span>
+            <span class="platform">Android · iOS</span>
+          </div>
+          <h3>Đèn Pin Đa Năng</h3>
+          <p class="app-subtitle">All-in-One Flashlight</p>
+          <p class="app-description">Biến đèn flash camera và màn hình điện thoại thành nguồn sáng, với các công cụ như SOS, Morse, Music Sync, la bàn và widget truy cập nhanh.</p>
+          <div class="features" aria-label="Tính năng chính">
+            <span>Đèn flash & màn hình</span>
+            <span>SOS · Morse</span>
+            <span>Music Sync · La bàn</span>
+          </div>
+          <a class="text-link" href="./flash-light/privacy-policy/">Chính sách quyền riêng tư <span aria-hidden="true">↗</span></a>
+        </article>
 
-    <h2>Google Fonts</h2>
-    <p>The app uses the Play typeface through the Google Fonts Flutter package. If a font file is not already available in the app or its cache and network access is available, the app may request it from Google Fonts. That request can reveal your IP address and basic technical connection information to Google. Google's handling of that information is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+        <article class="app-card">
+          <div class="app-top">
+            <span class="app-mark cartube" aria-hidden="true">CT</span>
+            <span class="platform">Android</span>
+          </div>
+          <h3>Cartube</h3>
+          <p class="app-subtitle">Video, âm thanh nền và playlist</p>
+          <p class="app-description">Ứng dụng tìm kiếm và phát video YouTube, nghe âm thanh nền, quản lý playlist và điều khiển phát trên Android Auto.</p>
+          <div class="features" aria-label="Tính năng chính">
+            <span>Mini player</span>
+            <span>Playlist</span>
+            <span>Android Auto</span>
+          </div>
+          <a class="text-link" href="./cartube/privacy-policy/">Chính sách quyền riêng tư <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
 
-    <h2>Collection, sharing, and accounts</h2>
-    <p>The app does not provide user accounts and does not operate a developer server for collecting or storing your microphone, motion, compass, or preference data. The app does not include advertising or analytics services. The Google Fonts request described above is the app's identified network-connected service. Google Play and your device platform may separately process information under their own policies.</p>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Liên hệ</h2>
+        <p>Gửi câu hỏi hoặc phản hồi về các ứng dụng.</p>
+      </div>
+      <a href="mailto:tuancq2704@gmail.com">tuancq2704@gmail.com</a>
+    </section>
+  </main>
 
-    <h2>Retention and deletion</h2>
-    <p>Local preferences remain on your device until you clear the app's storage or uninstall the app. Any downloaded font cache is also kept by the app on your device and can be removed by clearing app storage or uninstalling. The app does not retain the live microphone stream after it is processed.</p>
-
-    <h2>Security</h2>
-    <p>App preferences and any font cache are stored in app-managed storage on your device. Protect your device with its available screen-lock and security settings. No method of storage or transmission is completely risk-free.</p>
-
-    <h2>Children's privacy</h2>
-    <p>The app does not ask users to provide personal information or create an account. If you believe a child has sent personal information to the developer, contact us using the details below.</p>
-
-    <h2>Changes to this policy</h2>
-    <p>This policy may be updated when the app's features or data practices change. The latest version and effective date will be published on this page.</p>
-
-    <h2>Developer and privacy contact</h2>
-    <p>Developer: <span class="draft">Thomas Naut</span><br>
-    Privacy contact: <span class="draft">tuancq2704@gmail.com</span></p>
-  </section>
-
-  <section id="vietnamese" lang="vi">
-    <h2>Tiếng Việt</h2>
-    <p>Chính sách này giải thích cách Đèn Pin Đa Năng (tên tiếng Anh: All-in-One Flashlight) xử lý thông tin khi bạn sử dụng ứng dụng.</p>
-
-    <h2>Thông tin ứng dụng sử dụng</h2>
-    <ul>
-      <li><strong>Micro cho Music Sync:</strong> Khi bạn chủ động mở Music Sync và cấp quyền micro, ứng dụng nhận luồng âm thanh trực tiếp để tính mức âm thanh và điều khiển đèn pin. Âm thanh được xử lý trên thiết bị; ứng dụng không lưu hoặc gửi luồng âm thanh cho nhà phát triển.</li>
-      <li><strong>Cảm biến chuyển động:</strong> Nếu bật tính năng lắc để bật/tắt, ứng dụng dùng dữ liệu chuyển động khi màn hình LED đang mở để nhận biết thao tác lắc. Ở màn hình la bàn, dữ liệu từ kế được dùng để tính hướng. Các dữ liệu này được xử lý trên thiết bị và không gửi cho nhà phát triển.</li>
-      <li><strong>Cài đặt cục bộ:</strong> Ứng dụng lưu một số tùy chọn như bật/tắt thao tác lắc và ngôn ngữ trong bộ nhớ cục bộ của ứng dụng. Các tùy chọn này không được gửi cho nhà phát triển.</li>
-      <li><strong>Đèn pin:</strong> Ứng dụng điều khiển đèn LED phía sau của thiết bị. Tính năng này không được dùng để chụp hoặc lưu ảnh, video.</li>
-    </ul>
-
-    <h2>Google Fonts</h2>
-    <p>Ứng dụng dùng kiểu chữ Play thông qua gói Google Fonts dành cho Flutter. Nếu tệp phông chữ chưa có sẵn trong ứng dụng hoặc bộ nhớ đệm và thiết bị có kết nối mạng, ứng dụng có thể yêu cầu tải phông chữ từ Google Fonts. Yêu cầu này có thể cung cấp địa chỉ IP và thông tin kỹ thuật cơ bản về kết nối của bạn cho Google. Việc Google xử lý thông tin được mô tả trong <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
-
-    <h2>Thu thập, chia sẻ và tài khoản</h2>
-    <p>Ứng dụng không tạo tài khoản người dùng và không vận hành máy chủ riêng để thu thập hoặc lưu dữ liệu micro, chuyển động, la bàn hay tùy chọn của bạn. Ứng dụng không tích hợp dịch vụ quảng cáo hoặc phân tích. Yêu cầu Google Fonts nêu trên là dịch vụ kết nối mạng đã xác định của ứng dụng. Google Play và nền tảng của thiết bị có thể xử lý thông tin riêng theo chính sách của họ.</p>
-
-    <h2>Lưu giữ và xóa dữ liệu</h2>
-    <p>Tùy chọn cục bộ được giữ trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ cài đặt. Bộ nhớ đệm phông chữ đã tải (nếu có) cũng được lưu trong bộ nhớ do ứng dụng quản lý và có thể xóa bằng cách xóa dữ liệu ứng dụng hoặc gỡ cài đặt. Ứng dụng không lưu luồng âm thanh trực tiếp sau khi xử lý.</p>
-
-    <h2>Bảo mật</h2>
-    <p>Tùy chọn ứng dụng và bộ nhớ đệm phông chữ (nếu có) được lưu trong vùng lưu trữ do ứng dụng quản lý trên thiết bị. Hãy sử dụng các tính năng khóa màn hình và bảo mật sẵn có của thiết bị. Không có phương thức lưu trữ hoặc truyền tải nào an toàn tuyệt đối.</p>
-
-    <h2>Quyền riêng tư của trẻ em</h2>
-    <p>Ứng dụng không yêu cầu người dùng cung cấp thông tin cá nhân hoặc tạo tài khoản. Nếu bạn cho rằng trẻ em đã gửi thông tin cá nhân cho nhà phát triển, hãy liên hệ theo thông tin bên dưới.</p>
-
-    <h2>Thay đổi chính sách</h2>
-    <p>Chính sách có thể được cập nhật khi tính năng hoặc cách xử lý dữ liệu của ứng dụng thay đổi. Phiên bản mới nhất và ngày hiệu lực sẽ được đăng trên trang này.</p>
-
-    <h2>Nhà phát triển và liên hệ quyền riêng tư</h2>
-    <p>Nhà phát triển: <span class="draft">Thomas Naut</span><br>
-    Email liên hệ về quyền riêng tư: <span class="draft">tuancq2704@gmail.com</span></p>
-  </section>
-
-  <footer>
-    <p>All-in-One Flashlight / Đèn Pin Đa Năng · Effective date / Ngày hiệu lực: December 3, 2026</p>
+  <footer class="shell">
+    © 2026 Thomas Naut
   </footer>
-</main>
 </body>
 </html>
