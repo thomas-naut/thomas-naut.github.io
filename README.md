@@ -1,11 +1,12 @@
 # Thomas Naut — Trang cá nhân và chính sách ứng dụng
 
-`index.html` là trang giới thiệu chung. Cartube có trang riêng tại `cartube/`, chính sách quyền riêng tư tại `cartube/privacy-policy/` và điều khoản dịch vụ tại `cartube/terms-of-service/`.
+`index.html` là trang giới thiệu chung. ScreenTransfer có chính sách quyền riêng tư tại `screen-transfer/privacy-policy/`. Cartube có trang riêng tại `cartube/`, chính sách quyền riêng tư tại `cartube/privacy-policy/` và điều khoản dịch vụ tại `cartube/terms-of-service/`.
 
 | Nội dung | File nguồn | Nếu repo là `thomas-naut.github.io` | Nếu repo vẫn là `privacy-policy` |
 |---|---|---|---|
 | Trang thông tin chung | `index.html` | `https://thomas-naut.github.io/` | `https://thomas-naut.github.io/privacy-policy/` |
 | Trang Đèn Pin Đa Năng | `flash-light/privacy-policy/index.html` | `https://thomas-naut.github.io/flash-light/privacy-policy/` | `https://thomas-naut.github.io/privacy-policy/flash-light/privacy-policy/` |
+| Chính sách quyền riêng tư ScreenTransfer | `screen-transfer/privacy-policy/index.html` | `https://thomas-naut.github.io/screen-transfer/privacy-policy/` | `https://thomas-naut.github.io/privacy-policy/screen-transfer/privacy-policy/` |
 | Trang Cartube | `cartube/index.html` | `https://thomas-naut.github.io/cartube/` | `https://thomas-naut.github.io/privacy-policy/cartube/` |
 | Chính sách quyền riêng tư Cartube | `cartube/privacy-policy/index.html` | `https://thomas-naut.github.io/cartube/privacy-policy/` | `https://thomas-naut.github.io/privacy-policy/cartube/privacy-policy/` |
 | Điều khoản dịch vụ Cartube | `cartube/terms-of-service/index.html` | `https://thomas-naut.github.io/cartube/terms-of-service/` | `https://thomas-naut.github.io/privacy-policy/cartube/terms-of-service/` |
@@ -14,7 +15,7 @@ Repo GitHub hiện đã được đổi tên thành `thomas-naut/thomas-naut.git
 
 ## Cập nhật URL privacy policy trong Google Play Console
 
-1. Chọn đúng ứng dụng: **Đèn Pin Đa Năng** hoặc **Cartube**.
+1. Chọn đúng ứng dụng: **Đèn Pin Đa Năng**, **ScreenTransfer** hoặc **Cartube**.
 2. Mở **Monitor and improve → Policy and programs → App content**.
 3. Trong tab **Actioned**, tìm **Privacy policy** và chọn **Manage**. Nếu chưa thấy mục này, kiểm tra tab **Needs attention**.
 4. Thay URL bằng URL privacy policy ở hàng tương ứng rồi lưu.
